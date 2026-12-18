@@ -3,12 +3,106 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Site</title>
+  <title>Zachary Shin | Data Analyst</title>
+  <meta name="description" content="Data analyst with SQL, Python and BI experience. Reconciled $420M across 6,500+ DOJ assets, raised $20K from 40 sponsors, and built a CRM that tracks marketing ROI.">
+
+  <!-- Link preview when shared on LinkedIn. Replace YOURUSERNAME and add a 1200x630 image named preview.png -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Zachary Shin | Data Analyst">
+  <meta property="og:description" content="Data analyst. Reconciled $420M across 6,500+ DOJ assets and raised $20K from 40 sponsors.">
+  <meta property="og:url" content="https://YOURUSERNAME.github.io/">
+  <meta property="og:image" content="https://YOURUSERNAME.github.io/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, world</h1>
-  <button id="btn">Click me</button>
+
+  <header class="nav">
+    <a class="brand" href="#top">Zachary Shin</a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle" aria-label="Toggle dark mode">&#9680;</button>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <p class="eyebrow">Data Analysis &middot; Finance &middot; New Ventures</p>
+      <h1>I find the problems hiding in large datasets and turn them into decisions.</h1>
+      <p class="lead">SQL analyst and account manager with federal and higher-ed experience. I reconciled $420M across 6,500+ DOJ assets, raised $20K from 40 sponsors, and built a CRM that tracks marketing ROI.</p>
+      <div class="cta">
+        <a class="btn primary" href="#work">See my work</a>
+        <a class="btn" href="mailto:zacharyshin@outlook.com">Email me</a>
+      </div>
+    </section>
+
+    <section id="work">
+      <h2>Selected work</h2>
+      <div class="grid">
+
+        <article class="card">
+          <h3>DOJ asset records reconciliation</h3>
+          <p class="meta">Business Systems Analyst, Apex Systems (for SAIC) &middot; 2025</p>
+          <p class="stat">$420M<small>across 6,500+ assets</small></p>
+          <p>Reconciled DOJ forfeiture cases using 100 SQL queries in IBM Data Studio to surface discrepancies, and closed 68 JIRA business-requirement tickets. Also standardized a travel authorization form, cutting approvals from 3&ndash;5 days to 1.</p>
+        </article>
+
+        <article class="card">
+          <h3>Nonprofit sponsorship fundraising</h3>
+          <p class="meta">Sponsorship Chair, Mid-Atlantic Union of Vietnamese Student Associations &middot; 2023&ndash;2024</p>
+          <p class="stat">$20K raised<small>from 40 sponsors</small></p>
+          <p>Led the sponsorship team through corporate outreach and financial forecasting, and built a Google Sheets tracker across 11 conference teams to fulfill sponsor benefits.</p>
+        </article>
+
+        <article class="card">
+          <h3>Marketing pipeline and ROI tracking</h3>
+          <p class="meta">Assistant Consultant, Aneon Federal Solutions &middot; 2020&ndash;2024</p>
+          <p class="stat">CRM built and deployed<small>pipeline + campaign ROI</small></p>
+          <p>Built and deployed Zoho CRM to track the marketing pipeline and ROI, integrating WordPress analytics for email campaigns. Supported acquisition and program management for federal clients.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>I'm an Account Management Associate at EAB, where I manage higher-ed partner renewals and launch new managed services. Before that I did SQL analysis on DOJ asset records, supported federal agencies on VMware (185 tickets resolved), and built CRM tooling. I hold an M.S. in Management from George Washington University and Bloomberg Market Concepts certification.</p>
+      <ul class="skills">
+        <li>SQL</li>
+        <li>Python</li>
+        <li>Tableau</li>
+        <li>Power BI</li>
+        <li>Excel</li>
+        <li>Salesforce</li>
+        <li>JIRA</li>
+        <li>Zoho CRM</li>
+      </ul>
+      <dl class="facts">
+        <div><dt>Education</dt><dd>M.S. Management, George Washington University<br>B.S. Integrated Science &amp; Technology, James Madison University</dd></div>
+        <div><dt>Certifications</dt><dd>CompTIA Data+ &middot; Google Data Analytics &middot; Bloomberg Market Concepts</dd></div>
+        <div><dt>Languages</dt><dd>English (fluent) &middot; Japanese (conversational) &middot; Korean (conversational)</dd></div>
+      </dl>
+    </section>
+
+    <section id="contact">
+      <h2>Let's talk</h2>
+      <p>Open to data analyst, asset management, venture capital and new ventures roles. Reach out.</p>
+      <p>
+        <a href="mailto:zacharyshin@outlook.com">zacharyshin@outlook.com</a> &middot;
+        <a href="https://www.linkedin.com/in/zacharyshin/">LinkedIn</a>
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Zachary Shin</p>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
