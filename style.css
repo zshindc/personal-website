@@ -135,3 +135,17 @@ h2 { font-size: 1.5rem; margin: 0 0 20px; }
 }
 
 footer { padding-top: 24px; padding-bottom: 40px; color: var(--muted); font-size: 0.85rem; }
+
+/* Added for real content */
+.stat {
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 12px;
+  color: var(--accent);
+}
+.stat small { display: block; font-size: 0.8rem; font-weight: 500; color: var(--muted); }
+
+.facts { margin: 28px 0 0; display: grid; gap: 14px; }
+.facts dt { font-weight: 600; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.facts dd { margin: 2px 0 0; }
